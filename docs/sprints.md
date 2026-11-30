@@ -2,9 +2,9 @@
 
 ## Sprint 1
 - [x] AS-01 Initialize repository
-- [ ] AS-02 Configure Python environment
-- [ ] AS-03 Establish FastAPI backend
-- [ ] AS-04 Define schemas and mock tools
+- [x] AS-02 Configure Python environment
+- [x] AS-03 Establish FastAPI backend
+- [x] AS-04 Define schemas and mock tools
 
 ## Sprint 2
 - [ ] AS-05 Authentication and roles
@@ -31,4 +31,4 @@
 - [ ] AS-20 Docker and CI
 - [ ] AS-21 README, demo and release
 
-Tasks are complete only after verification. AS-02–04 are awaiting runtime tests.
+Tasks are complete only after verification. Sprint 1 verified locally on Windows with Python 3.11: 5 passed, 1 warning in 2.39s; Uvicorn startup complete; GET /docs returned 200 OK. Warning not yet investigated.
